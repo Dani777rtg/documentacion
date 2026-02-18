@@ -38,7 +38,7 @@ El **Sistema POS San José Premium** es una solución completa de punto de venta
 - **📊 Reportes y Estadísticas**: Dashboard con métricas de ventas en tiempo real
 - **📱 Diseño Responsive**: Optimizado para tablets y dispositivos táctiles
 - **🔒 Seguridad Avanzada**: Autenticación JWT y validaciones en tiempo real
-- **🧾 Facturación Electrónica**: Integración con LaFactura.co para envío instantáneo
+- **🧾 Facturación Electrónica**: Integración con .co para envío instantáneo
 
 ## 🏗️ Arquitectura del Sistema
 
@@ -50,7 +50,7 @@ graph TB
     E --> A
     F[Sistema de Autenticación JWT] --> B
     G[Validaciones en Tiempo Real] --> A
-    B --> H[LaFactura.co API]
+    B --> H[FactusAPI]
     H --> I[DIAN Colombia]
     H --> J[Email Cliente]
 ```
@@ -456,7 +456,7 @@ npm test
 
 ## 🚀 Próximas Funcionalidades
 
-- [x] **Facturación Electrónica**: Integración con LaFactura.co ✅
+- [x] **Facturación Electrónica**: Integración con .co ✅
 - [ ] **Reportes Avanzados**: Gráficos y estadísticas detalladas
 - [ ] **Modo Offline**: Funcionamiento sin conexión
 - [ ] **Impresión de Tickets**: Integración con impresoras térmicas
